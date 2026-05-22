@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <!-- Basic Page Needs
+  ================================================== -->
+    <title>Validar Certidão</title>
+    <!-- Mobile Specific Metas
+  ================================================== -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Bootstrap App Landing Template">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="author" content="Themefisher">
+    <meta name="generator" content="Themefisher Small Apps Template v1.0">
+    <!-- Favicon -->
+    <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
+    <!-- PLUGINS CSS STYLE -->
+    <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="plugins/themify-icons/themify-icons.css">
+    <link rel="stylesheet" href="plugins/slick/slick.css">
+    <link rel="stylesheet" href="plugins/slick/slick-theme.css">
+    <link rel="stylesheet" href="plugins/fancybox/jquery.fancybox.min.css">
+    <link rel="stylesheet" href="plugins/aos/aos.css">
+    <!-- CUSTOM CSS -->
+    <link href="css/style.css" rel="stylesheet">
+    <style type="text/css">
+  body {
+	background-color: #F8F9FB;
+	background-image: url();
+}
+  body,td,th {
+	font-size: 14px;
+}
+  a:hover {
+	color: #00CC00;
+}
+  </style>
+  </head>
+  <body class="body-wrapper" data-spy="scroll" data-target=".privacy-nav">
+    <p> </p>
+    <nav class="navbar main-nav navbar-expand-lg px-2 px-sm-0 py-2 py-lg-0">
+      <div class="container"><br>
+      </div>
+    </nav>
+    <p></p>
+    <p></p>
+    <table style="width: 100%;" border="0">
+      <tbody>
+        <tr>
+          <td>&nbsp; &nbsp; </td>
+          <td><img src="images/logo.png" alt="" style="width: 127px; height: 47px;"><br>
+          </td>
+          <td style="text-align: right;"><img src="images/enter.jpg" alt=""></td>
+          <td>&nbsp;&nbsp;&nbsp; </td>
+        </tr>
+      </tbody>
+    </table>
+    <p><img src="images/lista.jpg" class="img-fluid" alt="Imagem responsiva"> </p>
+    <span style="color: #279ec5;"></span>
+    <table style="width: 100%;" border="0">
+      <tbody>
+        <tr>
+          <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
+          <td>
+            <h6><a href="https://home.registrocivil.org.br/" target="_blank" title="Menu IdRC"><span
+
+                  style="color: #279ec5;"><u>Home</u> </span></a><span style="color: #279ec5;">
+                &nbsp; &nbsp; <u><a href="https://sistema.registrocivil.org.br/portal/index.cfm?loginCRC"
+
+                    target="_blank" title="Central de informações do Registro Civil">CRC</a></u>
+                &nbsp; &nbsp; <a href="https://carteira.registrocivil.org.br/"
+
+                  target="_blank" title="Portal de assinatura da ICP-RC, utilizando o IdRC">
+                  <u>Carteira</u> </a> &nbsp; &nbsp; <u><a href="https://assinatura.registrocivil.org.br/"
+
+                    target="_blank" title="Portal de assinatura da ICP-RC, utilizando o IdRC">Assinatura
+                    </a></u> &nbsp; &nbsp; <u><a href="https://protocolo.registrocivil.org.br/"
+
+                    target="_blank" title="Portal de assinatura da ICP-RC, utilizando o IdRC">Protocolo
+                    </a></u> &nbsp; &nbsp; <u><a href="https://api.sipe.registrocivil.org.br/auth/idrc"
+
+                    target="_blank" title="Sistema integrado de pagamentos eletrônicos - SIPE - ON-RCPN">Frente
+                    de Caixa</a></u></span></h6>
+          </td>
+          <td><br>
+          </td>
+          <td><br>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p><img src="images/lista.jpg" class="img-fluid" alt="Imagem responsiva"></p>
+    <br>
+    <table style="width: 100%;" border="0">
+      <tbody>
+        <tr>
+          <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </td>
+          <td>
+            <h6><a href="https://home.registrocivil.org.br/" target="_blank" title="Menu IdRC"><span
+
+                  style="color: #43b7c4;"><span style="color: #33cc00;"><u>Home</u>
+                  </span></span></a><span style="color: #33cc00;"> &gt; <u><a href="https://certidao.registrocivil.org.br/"
+
+                    target="_blank" title="Central de informações do Registro Civil">Certidão
+                    Eletrônica</a></u> &gt; <a href="https://certidao.github.io/registrocivil.org.br-validar-yc49-5sga-">
+                  <u>Validar</u> </a> &gt; <a href="" target="" title="Portal de assinatura da ICP-RC, utilizando o IdRC">Documento
+                  Válido</a></span></h6>
+            <p><br>
+            </p>
+            <p style="text-align: center;"><b><span style="font-family: Sitka Small;">Validação
+                  de certidão Eletrônica</span></b></p>
+            <p></p>
+          </td>
+          <td><br>
+          </td>
+          <td><br>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p><br>
+    </p>
+    <h6>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <br> </h6>
+    <br>
+    <section class="">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 order-2 order-md-1 text-center text-md-left"><br>
+            <h1 class="text-white font-weight-bold mb-4">
+              <p><a href="images/cert0001/ficha.pdf"
+
+                  target="new"><img src="images/cert0001/dados.png" alt="screenshot"
+
+                    class="img-fluid" height="829" width="558"><br>
+                </a></p>
+              <p><a href="images/cert0001/dados.jpg" target="new"><br>
+                </a></p>
+              <p><a href="images/cert0001/dados.jpg" target="new"><br>
+                </a></p>
+              <p><a href="images/cert0001/dados.jpg" target="new"><br>
+                </a></p>
+              <p><a href="images/cert0001/dados.jpg" target="new"><br>
+                </a></p>
+              <p><a href="images/cert0001/dados.jpg" target="new"><br>
+                </a></p>
+              <p><a href="images/cert0001/dados.jpg" target="new"></a> <br>
+                <br>
+              </p>
+            </h1>
+          </div>
+          <div class="col-md-6 text-center order-1 order-md-2">
+            <p><a href="images/cert0001/certidao.pdf" target="new"><img class="img-fluid"
+
+                  src="images/cert0001/0001.jpeg" alt="screenshot"><br>
+            </a></p>
+            <p><a href="images/cert0001/certidao.pdf" target="new"><br>
+              </a></p>
+            <p><a href="images/cert0001/certidao.pdf" target="new"><br>
+              </a></p>
+            <br>
+            <p><br>
+            </p>
+            <p><br>
+            </p>
+            <p><br>
+            </p>
+            <p><br>
+            </p>
+            <p><br>
+            </p>
+            <p><br>
+            </p>
+            <p><br>
+              <br>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--====  End of Hero Section  ====-->
+    <!--==================================
+=            Feature Grid            ====================================-->
+    <!--============================
+=            Footer            ==============================-->
+    <footer>
+      <div class="footer-main">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-4 col-md-12 m-md-auto align-self-center">
+              <div class="block"> <a href="index.html"><img src="images/logo.png"
+
+                    alt="footer-logo" width="125"></a>
+                <!-- Social Site Icons -->
+                <ul class="social-icon list-inline">
+                  <li class="list-inline-item"> <img src="images/redessociais.jpg"
+
+                      height="149" width="229"> </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-2 col-md-3 col-6 mt-5 mt-lg-0">
+              <div class="block-2">
+                <!-- heading -->
+                <h6>Institucional</h6>
+                <!-- links -->
+                <ul>
+                  <li><a href="https://onrcpn.org.br/index.php/politica-de-privacidade">Política
+                      de privacidade</a></li>
+                  <li><a href="https://onrcpn.org.br/index.php/privacidade-e-lgpd">Privacidade
+                      e LGPD</a></li>
+                  <li><a href="https://status.registrocivil.org.br/status/onrcpn">Status
+                      de serviços</a></li>
+                  <li><a href="https://registrocivil.org.br/integracoes">Integrações
+                      ON-RCPN</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-2 col-md-3 col-6 mt-5 mt-lg-0">
+              <div class="block-2">
+                <!-- heading -->
+                <h6>Contato</h6>
+                <!-- links -->
+                <ul>
+                  <li><a href="">Endereço: SRTVS Quadra 701 Lote 5, Bloco A –
+                      Sala 221 – Centro Empresarial Brasília CEP: 70.340-907 –
+                      Brasília-DF</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-2 col-md-3 col-6 mt-5 mt-lg-0">
+              <div class="block-2">
+                <!-- heading -->
+                <h6>Surgiu alguma dúvida?</h6>
+                <!-- links -->
+                <ul>
+                  <li><a href="https://crcnacional.movidesk.com/kb/pt-br/Search"><img
+
+                        src="images/perguntas.jpg" height="34" width="170"></a></li>
+                  <li><a href=""><img src="images/continua.jpg" height="39" width="170"></a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-2 col-md-3 col-6 mt-5 mt-lg-0">
+              <div class="block-2">
+                <!-- heading -->
+                <h6>Suporte</h6>
+                <!-- links -->
+                <ul>
+                  <li><a href="">Fone: (11) 5555-9252</a></li>
+                  <li><a href="https://get.teamviewer.com/6nfhs8y"><img src="images/acesso.jpg"
+
+                        height="29" width="150"></a></li>
+                  <li><a href="https://api.whatsapp.com/send?phone=5511916864012&amp;text=Desejo%20suporte"><img
+
+                        src="images/whats.jpg" height="30" width="150"></a></li>
+                  <li><a href=""><img src="images/redes.jpg" height="59" width="150"></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center bg-dark py-4">
+        <p><img src="images/roda.jpg" alt="screenshot" class="img-fluid" height="829"
+
+            width="558"> </p>
+      </div>
+      <div class="text-center bg-dark py-1"> <small>
+          <p><a href="https://themewagon.com/"></a></p>
+        </small> </div>
+    </footer>
+    <!-- To Top -->
+    <!-- JAVASCRIPTS -->
+    <script src="plugins/jquery/jquery.min.js"></script>
+    <script src="plugins/bootstrap/bootstrap.min.js"></script>
+    <script src="plugins/slick/slick.min.js"></script>
+    <script src="plugins/fancybox/jquery.fancybox.min.js"></script>
+    <script src="plugins/syotimer/jquery.syotimer.min.js"></script>
+    <script src="plugins/aos/aos.js"></script>
+    <!-- google map -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAgeuuDfRlweIs7D6uo4wdIHVvJ0LonQ6g"></script>
+    <script src="plugins/google-map/gmap.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
